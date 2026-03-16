@@ -1,0 +1,13 @@
+													Teorica
+1-  o abstract subscreve o ultimo escopo feito durante o programa, se o programador tentar instanciar essa classe no código irá dar erro.
+
+2- Representam a organização deste projeto.
+
+3- Implicam no resultado final do programa
+
+4-interfere de um jeito que o programa tenha um fundamento em sua função
+
+5-
+
+
+													Teoria
